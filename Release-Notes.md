@@ -1,5 +1,11 @@
 This page describes the additions (**NEW**), changes (**CHG**) and bug fixes (**FIX**) that have been made to Humbug in recent versions.
 
+# New in 1.17.10.09
+
+ - **ADD**: Added Kotlin runtime.
+ - **CHG**: Switched some classes to Kotlin code.
+ - **CHG**: Changed image rename feature to use a wizard.
+
 # New in 1.17.01.18
 
  - **CHG**: Updated copyright notice.
