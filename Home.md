@@ -2,4 +2,4 @@ Welcome to the Humbug wiki! Please use the side menu to navigate to the page you
 
 For more information on Humbug, or to download the application, please visit the [Humbug website](http://ics.hutton.ac.uk/humbug).
 
-For help, you can select a topic from the table of contents below, or use the summary list located in the sidebar on the left of every page. Don't hesitate to [contact us](mailto:germinate@hutton.ac.uk) if you require more information on any issues you have with running Humbug.
+For help, you can select a topic from the table of contents below, or use the summary list located in the sidebar on the right of every page. Don't hesitate to [contact us](mailto:germinate@hutton.ac.uk) if you require more information on any issues you have with running Humbug.
