@@ -1,4 +1,4 @@
-This page describes the additions (**NEW**), changes (**CHG**) and bug fixes (**FIX**) that have been made to Humbug in recent versions.
+This page describes the additions (**ADD**), changes (**CHG**) and bug fixes (**FIX**) that have been made to Humbug in recent versions.
 
 # New in 1.17.10.13
 
