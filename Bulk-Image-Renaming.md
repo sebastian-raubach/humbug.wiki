@@ -8,7 +8,8 @@ To start the process, select `File` `>` `Bulk image renaming`. A new dialog will
 
 # Advanced options
 
-[[images/humbug-image-renamer-dialog.png]]
+[[images/humbug-image-renamer-dialog-folders.png]]
+[[images/humbug-image-renamer-dialog-options.png]]
 
 Humbug allows you to specify what should happen if any of the two following cases occurs:
 
