@@ -19,5 +19,7 @@ Humbug allows you to specify what should happen if any of the two following case
  - **On multiple barcodes**: What to do if more than one barcode is found in the image?
    - **Concatenate barcodes**: Concatenates (joins/chains) all barcodes together separated by "-" symbols.
    - **Pick first barcode**: Picks the first found barcode.
+ - **Restrict to barcode type**: Humbug will only look for barcodes of the given type in the images and ignore all other barcodes.
+ - **'Try harder' mode**: Optimizes the scanning process for accuracy, but will slow it down.
 
 Note that Humbug cannot guarantee any specific order of barcodes if multiple barcodes are found in an image.
